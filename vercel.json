@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "name": "personal-portfolio-page",
+  "builds": [
+    { "src": "portfolio.html", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/", "dest": "/portfolio.html" },
+    { "src": "/portfolio.html", "dest": "/portfolio.html" }
+  ]
+}
